@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+venv/
+ENV/
+env/
+chroma_store/
+*.egg-info/
+dist/
+build/
+.streamlit/
